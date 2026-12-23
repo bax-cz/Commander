@@ -257,6 +257,10 @@ namespace Commander
 			compareFiles();
 			break;
 
+		case EFcCommand::Base64Convert:
+			base64ConvertGui();
+			break;
+
 		case EFcCommand::ConnectNetDrive:
 			connectNetworkDriveGui();
 			break;

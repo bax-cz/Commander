@@ -1282,6 +1282,9 @@ namespace Commander
 		case 0x41: // "A - select all"
 			_pParentTab->processCommand( EFcCommand::SelectAll );
 			break;
+		case 0x42: // "B - base64 convert"
+			_pParentTab->processCommand( EFcCommand::Base64Convert );
+			break;
 		case VK_SUBTRACT:
 		case 0x44: // "D - unselect all"
 			_pParentTab->processCommand( EFcCommand::UnselectAll );

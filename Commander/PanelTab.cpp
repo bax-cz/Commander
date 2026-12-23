@@ -9,6 +9,7 @@
 #include "MiscUtils.h"
 #include "MenuUtils.h"
 #include "ToolBarUtils.h"
+#include "Base64Convert.h"
 #include "CalculateChecksums.h"
 #include "ChangeCase.h"
 #include "ChangeAttributes.h"
@@ -539,6 +540,7 @@ namespace Commander
 		_availableCommands[EFcCommand::CompareFiles] = canCompareFiles;
 		_availableCommands[EFcCommand::ConnectNetDrive] = true;
 		_availableCommands[EFcCommand::DisconnectNetDrive] = true;
+		_availableCommands[EFcCommand::Base64Convert] = true;
 		_availableCommands[EFcCommand::OpenFolderActive] = !isReadOnly;
 		_availableCommands[EFcCommand::OpenFolderComputer] = true;
 		_availableCommands[EFcCommand::OpenFolderControlPanel] = true;
@@ -662,6 +664,7 @@ namespace Commander
 			MenuUtils::enableItem( _menuBar, IDM_COMMANDS_COMPAREFILES,      _availableCommands[EFcCommand::CompareFiles] );
 			MenuUtils::enableItem( _menuBar, IDM_COMMANDS_CONNECTNETDRIVE,   _availableCommands[EFcCommand::ConnectNetDrive] );
 			MenuUtils::enableItem( _menuBar, IDM_COMMANDS_DISCONNECTNETDRIVE,_availableCommands[EFcCommand::DisconnectNetDrive] );
+			MenuUtils::enableItem( _menuBar, IDM_COMMANDS_BASE64CONVERT,     _availableCommands[EFcCommand::Base64Convert] );
 			MenuUtils::enableItem( _menuBar, IDM_COMMANDS_FINDFILES,         _availableCommands[EFcCommand::FindFiles] );
 			MenuUtils::enableItem( _menuBar, IDM_COMMANDS_MAKEFILELIST,      _availableCommands[EFcCommand::MakeFileList] );
 			MenuUtils::enableItem( _menuBar, IDM_COMMANDS_GOTOSHORTCUTTARGET,_availableCommands[EFcCommand::GoShortcutTarget] );
@@ -1524,6 +1527,14 @@ bool testThreadProc( const std::wstring& dirName, const std::wstring& fileName )
 	{
 		auto result = WNetDisconnectDialog( FCS::inst().getFcWindow(), RESOURCETYPE_DISK );
 		PrintDebug("WNetDisconnectDialog: %d",result);
+	}
+
+	//
+	// Base64 string convertor
+	//
+	void CPanelTab::base64ConvertGui()
+	{
+		CBaseDialog::createModeless<CBase64Convert>( FCS::inst().getFcWindow() );
 	}
 
 	//

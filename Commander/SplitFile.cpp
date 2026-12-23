@@ -29,7 +29,7 @@ namespace Commander
 	}
 
 	//
-	// Text input with params initialization
+	// Split file dialog initialization
 	//
 	void CSplitFile::onInit()
 	{
@@ -139,22 +139,15 @@ namespace Commander
 	}
 
 	//
-	// Text input with params when Ok button pressed
+	// Ok button pressed
 	//
 	bool CSplitFile::onOk()
 	{
 		ShowWindow( GetDlgItem( _hDlg, IDC_SPLITFILE_PROGRESS ), SW_SHOWNORMAL );
 
-	//	auto id = MiscUtils::getCheckedRadio( _hDlg, { IDC_SPLITFILE_RB_SIZE, IDC_SPLITFILE_RB_PARTS } );
-
 		std::wstring tempStr;
-		MiscUtils::getWindowText( GetDlgItem(_hDlg, IDE_SPLITFILE_OUTDIR ), tempStr );
+		MiscUtils::getWindowText( GetDlgItem( _hDlg, IDE_SPLITFILE_OUTDIR ), tempStr );
 		_outDir = PathUtils::addDelimiter( tempStr );
-
-	//	MiscUtils::getWindowText( GetDlgItem( _hDlg, IDC_SPLITFILE_SIZE ), tempStr );
-	//	convert2Num( _hDlg, tempStr, _partSize );
-
-	//	_numParts = GetDlgItemInt( _hDlg, IDE_SPLITFILE_PARTS, NULL, FALSE );
 
 		updateGuiStatus( false );
 
@@ -501,7 +494,7 @@ namespace Commander
 	}
 
 	//
-	// Message handler for text input box
+	// Message handler
 	//
 	INT_PTR CALLBACK CSplitFile::dialogProc( UINT message, WPARAM wParam, LPARAM lParam )
 	{

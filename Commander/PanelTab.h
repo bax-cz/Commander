@@ -90,6 +90,7 @@ namespace Commander
 		void compareDirectoriesGui();
 		void connectNetworkDriveGui();
 		void disconnectNetworkDriveGui();
+		void base64ConvertGui();
 
 		void processFileOperations( EFcCommand cmd );
 		bool focusShortcutTarget( const std::wstring& itemName );

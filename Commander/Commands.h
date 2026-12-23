@@ -82,6 +82,7 @@ namespace Commander
 		CompareFiles,
 		ConnectNetDrive,
 		DisconnectNetDrive,
+		Base64Convert,
 		OpenFolderActive,
 		OpenFolderComputer,
 		OpenFolderControlPanel,

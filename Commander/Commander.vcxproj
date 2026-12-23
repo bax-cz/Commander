@@ -224,6 +224,7 @@
     <ClInclude Include="ArchiveReader.h" />
     <ClInclude Include="ArchiveTypes.h" />
     <ClInclude Include="BackgroundWorker.h" />
+    <ClInclude Include="Base64Convert.h" />
     <ClInclude Include="BaseDataProvider.h" />
     <ClInclude Include="BaseDialog.h" />
     <ClInclude Include="BaseReader.h" />
@@ -539,6 +540,7 @@
     <ClCompile Include="ArchiveDataProvider.cpp" />
     <ClCompile Include="ArchiveReader.cpp" />
     <ClCompile Include="BackgroundWorker.cpp" />
+    <ClCompile Include="Base64Convert.cpp" />
     <ClCompile Include="BaseReader.cpp" />
     <ClCompile Include="bcb_stuff.cpp" />
     <ClCompile Include="CalculateChecksums.cpp" />

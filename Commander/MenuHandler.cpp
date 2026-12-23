@@ -192,6 +192,9 @@ namespace Commander
 		case IDM_COMMANDS_FINDFILES:
 			activeTab->processCommand( EFcCommand::FindFiles );
 			break;
+		case IDM_COMMANDS_BASE64CONVERT:
+			activeTab->processCommand( EFcCommand::Base64Convert );
+			break;
 		case IDM_COMMANDS_MAKEFILELIST:
 			activeTab->processCommand( EFcCommand::MakeFileList );
 			break;

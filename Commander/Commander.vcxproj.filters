@@ -438,6 +438,9 @@
     <ClInclude Include="HttpDownloadFile.h">
       <Filter>Header Files\Dialogs</Filter>
     </ClInclude>
+    <ClInclude Include="Base64Convert.h">
+      <Filter>Header Files\Dialogs</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="stdafx.cpp">
@@ -1276,6 +1279,9 @@
     </ClCompile>
     <ClCompile Include="SshDataProvider.cpp">
       <Filter>Source Files\DataProviders</Filter>
+    </ClCompile>
+    <ClCompile Include="Base64Convert.cpp">
+      <Filter>Source Files\Dialogs</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
